@@ -19,7 +19,7 @@ Yuki Tsunoda
 
 Lando Norris
 
-+ and other drivers who are not problematic
+plus other drivers who are not problematic
      
 ──────⊹⊱✫⊰⊹──────
 
